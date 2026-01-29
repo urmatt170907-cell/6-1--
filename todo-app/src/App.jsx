@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useTodoStore } from './Store'
+import { useTodoStore } from './Todo.js'
 import './App.css'
 
 function App() {
